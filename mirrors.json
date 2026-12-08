@@ -4,30 +4,22 @@
   },
   "marcantonio-dev/Handy": {
     "staged": {
-      "seen": "2026-12-01T04:34:10+00:00",
-      "sha": "e95d488805ed95268f5f0e7482b806c4d9851d51"
+      "seen": "2026-12-08T03:25:49+00:00",
+      "sha": "bd77b22ee33231114da09aff91b37810b9d0e955"
     },
     "upstream": "cjpais/Handy"
   },
   "marcantonio-dev/agent-browser": {
     "staged": {
-      "seen": "2026-12-01T04:34:10+00:00",
-      "sha": "f70fe8d918b364ad735d5535c853893d15d32cdb"
+      "seen": "2026-12-08T03:25:49+00:00",
+      "sha": "2dbc2af93fc78fe0f0f5606e69b361beaa5925bc"
     },
     "upstream": "vercel-labs/agent-browser"
   },
   "marcantonio-dev/mcp_excalidraw": {
-    "staged": {
-      "seen": "2026-12-01T04:34:10+00:00",
-      "sha": "4104b33b0c8b97d7a30fafa88b378fe47616969b"
-    },
     "upstream": "yctimlin/mcp_excalidraw"
   },
   "marcantonio-dev/pi-caveman": {
-    "staged": {
-      "seen": "2026-12-01T04:34:10+00:00",
-      "sha": "b8f6cb4998ac8a7599fad6e4a92c0d36609b418e"
-    },
     "upstream": "jonjonrankin/pi-caveman"
   },
   "marcantonio-dev/pi-claude-code": {
@@ -35,8 +27,8 @@
   },
   "marcantonio-dev/playwright-cli": {
     "staged": {
-      "seen": "2026-12-01T04:34:10+00:00",
-      "sha": "bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2"
+      "seen": "2026-12-08T03:25:49+00:00",
+      "sha": "57a222af808cdabefb76413a8f4f10f8562e4ca2"
     },
     "upstream": "microsoft/playwright-cli"
   }
