@@ -1,18 +1,22 @@
 {
   "marcantonio-dev/ECC": {
+    "staged": {
+      "seen": "2026-12-15T11:16:30+00:00",
+      "sha": "841ad29277cb5f35cf7051cb72e1cbb9c9246659"
+    },
     "upstream": "affaan-m/ECC"
   },
   "marcantonio-dev/Handy": {
     "staged": {
-      "seen": "2026-12-08T03:25:49+00:00",
-      "sha": "bd77b22ee33231114da09aff91b37810b9d0e955"
+      "seen": "2026-12-15T11:16:30+00:00",
+      "sha": "da0efb5e43273ce8bd5901362079726b9843d62d"
     },
     "upstream": "cjpais/Handy"
   },
   "marcantonio-dev/agent-browser": {
     "staged": {
-      "seen": "2026-12-08T03:25:49+00:00",
-      "sha": "2dbc2af93fc78fe0f0f5606e69b361beaa5925bc"
+      "seen": "2026-12-15T11:16:30+00:00",
+      "sha": "d0f06133e8e30f699c6ac7d435e4dd04c899beea"
     },
     "upstream": "vercel-labs/agent-browser"
   },
@@ -27,8 +31,8 @@
   },
   "marcantonio-dev/playwright-cli": {
     "staged": {
-      "seen": "2026-12-08T03:25:49+00:00",
-      "sha": "57a222af808cdabefb76413a8f4f10f8562e4ca2"
+      "seen": "2026-12-15T11:16:30+00:00",
+      "sha": "d959ce0253a77c2d3762a7d723991c27b42911b4"
     },
     "upstream": "microsoft/playwright-cli"
   }
