@@ -1,22 +1,18 @@
 {
   "marcantonio-dev/ECC": {
     "staged": {
-      "seen": "2026-12-15T11:16:30+00:00",
-      "sha": "841ad29277cb5f35cf7051cb72e1cbb9c9246659"
+      "seen": "2026-12-21T21:58:25+00:00",
+      "sha": "2cf567c031dc11b42375b90924b6bbeed6bed43e"
     },
     "upstream": "affaan-m/ECC"
   },
   "marcantonio-dev/Handy": {
-    "staged": {
-      "seen": "2026-12-15T11:16:30+00:00",
-      "sha": "da0efb5e43273ce8bd5901362079726b9843d62d"
-    },
     "upstream": "cjpais/Handy"
   },
   "marcantonio-dev/agent-browser": {
     "staged": {
-      "seen": "2026-12-15T11:16:30+00:00",
-      "sha": "d0f06133e8e30f699c6ac7d435e4dd04c899beea"
+      "seen": "2026-12-21T21:58:25+00:00",
+      "sha": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d"
     },
     "upstream": "vercel-labs/agent-browser"
   },
@@ -31,8 +27,8 @@
   },
   "marcantonio-dev/playwright-cli": {
     "staged": {
-      "seen": "2026-12-15T11:16:30+00:00",
-      "sha": "d959ce0253a77c2d3762a7d723991c27b42911b4"
+      "seen": "2026-12-21T21:58:25+00:00",
+      "sha": "e21cc1fbaaff0f57dedc4e1a07f174978f729403"
     },
     "upstream": "microsoft/playwright-cli"
   }
